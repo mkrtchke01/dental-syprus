@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1100" width="900" height="1100" role="img" aria-label="Dentist portrait">
+  <defs>
+    <linearGradient id="dbg" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0" stop-color="#f7f1e6"/>
+      <stop offset="1" stop-color="#dfe8e5"/>
+    </linearGradient>
+    <linearGradient id="scrub" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0" stop-color="#17807f"/>
+      <stop offset="1" stop-color="#0d5f61"/>
+    </linearGradient>
+    <filter id="dblur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="42"/>
+    </filter>
+  </defs>
+
+  <rect width="900" height="1100" fill="url(#dbg)"/>
+  <g filter="url(#dblur)" opacity="0.7">
+    <circle cx="700" cy="220" r="180" fill="#fff5e2"/>
+    <circle cx="140" cy="880" r="220" fill="#cfe3e0"/>
+  </g>
+
+  <!-- shoulders -->
+  <path d="M170 1100 q0 -300 280 -300 t280 300 Z" fill="url(#scrub)"/>
+  <path d="M380 812 q70 92 140 0 l40 22 -110 150 -110 -150 Z" fill="#f4ece0" opacity="0.9"/>
+
+  <!-- neck + head -->
+  <path d="M406 700 h88 v130 q-44 40 -88 0 Z" fill="#e8c9a8"/>
+  <ellipse cx="450" cy="580" rx="126" ry="152" fill="#f0d5b6"/>
+  <path d="M324 566 q0 -156 126 -156 t126 156 q0 -40 -24 -66 q-92 22 -204 -14 Z" fill="#3b3229"/>
+  <g fill="#3b3229" opacity="0.9">
+    <ellipse cx="404" cy="572" rx="13" ry="9"/>
+    <ellipse cx="496" cy="572" rx="13" ry="9"/>
+  </g>
+  <path d="M414 646 q36 26 72 0" stroke="#c48f6a" stroke-width="7" fill="none" stroke-linecap="round"/>
+
+  <!-- collar detail -->
+  <path d="M330 1000 h240" stroke="#ffffff" stroke-width="6" opacity="0.25"/>
+</svg>

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1100" width="900" height="1100" role="img" aria-label="Treatment room">
+  <defs>
+    <linearGradient id="cwall" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0" stop-color="#fbf7f0"/>
+      <stop offset="1" stop-color="#e9e3d8"/>
+    </linearGradient>
+    <linearGradient id="cwin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#dff0ee"/>
+      <stop offset="1" stop-color="#9fcac9"/>
+    </linearGradient>
+    <filter id="cblur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="34"/>
+    </filter>
+  </defs>
+
+  <rect width="900" height="1100" fill="url(#cwall)"/>
+
+  <!-- window -->
+  <rect x="470" y="90" width="380" height="470" rx="18" fill="url(#cwin)"/>
+  <g stroke="#f7f2e9" stroke-width="10" opacity="0.9">
+    <path d="M660 90 V560"/>
+    <path d="M470 330 H850"/>
+  </g>
+  <g filter="url(#cblur)" opacity="0.55">
+    <circle cx="770" cy="240" r="70" fill="#fff4dd"/>
+    <rect x="470" y="430" width="380" height="130" fill="#5aa3a2"/>
+  </g>
+
+  <!-- light beam -->
+  <path d="M470 120 L120 700 L340 760 L560 200 Z" fill="#fffaf0" opacity="0.5" filter="url(#cblur)"/>
+
+  <!-- dental chair -->
+  <g>
+    <path d="M250 700 q0 -40 44 -40 h240 q44 0 44 40 v40 h-328 Z" fill="#0f6f70"/>
+    <path d="M300 660 v-260 q0 -46 48 -46 h60 q40 0 40 44 v262 Z" fill="#158082"/>
+    <path d="M356 356 q0 -60 62 -60 h44 q40 0 40 40 v46 h-146 Z" fill="#1a9092"/>
+    <rect x="238" y="740" width="352" height="26" rx="13" fill="#0c5b5d"/>
+    <rect x="382" y="766" width="64" height="150" rx="14" fill="#0c5b5d"/>
+    <rect x="292" y="908" width="244" height="30" rx="15" fill="#0a4b4d"/>
+  </g>
+
+  <!-- operating lamp -->
+  <g>
+    <path d="M640 300 h14 v250 h-14 Z" fill="#cbbda6"/>
+    <path d="M560 548 h176 l-30 74 h-116 Z" fill="#f3ece0"/>
+    <rect x="596" y="616" width="104" height="18" rx="9" fill="#dcd0ba"/>
+  </g>
+
+  <!-- cabinet -->
+  <g>
+    <rect x="60" y="700" width="200" height="240" rx="16" fill="#f4ece0"/>
+    <rect x="60" y="700" width="200" height="16" rx="8" fill="#e0d3bd"/>
+    <path d="M110 790 h100" stroke="#c9b89c" stroke-width="8" stroke-linecap="round"/>
+    <path d="M110 870 h100" stroke="#c9b89c" stroke-width="8" stroke-linecap="round"/>
+  </g>
+
+  <!-- plant -->
+  <g>
+    <path d="M736 940 h120 l-16 132 h-88 Z" fill="#e6dac4"/>
+    <g stroke="#5b7d6b" stroke-width="10" stroke-linecap="round" fill="none">
+      <path d="M796 940 V790"/>
+      <path d="M796 856 C 730 830 712 782 726 738"/>
+      <path d="M796 830 C 862 806 880 760 866 716"/>
+      <path d="M796 806 C 764 760 772 712 800 682"/>
+    </g>
+  </g>
+
+  <rect y="940" width="900" height="160" fill="#efe6d6"/>
+</svg>

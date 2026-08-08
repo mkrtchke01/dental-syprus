@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1100" width="900" height="1100" role="img" aria-label="Sea view villa">
+  <defs>
+    <linearGradient id="ssky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f6efe2"/>
+      <stop offset="1" stop-color="#c6dedd"/>
+    </linearGradient>
+    <linearGradient id="ssea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4d9c9d"/>
+      <stop offset="1" stop-color="#125f64"/>
+    </linearGradient>
+    <linearGradient id="spool" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8fd0cd"/>
+      <stop offset="1" stop-color="#3d9fa0"/>
+    </linearGradient>
+    <filter id="sblur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="30"/>
+    </filter>
+  </defs>
+
+  <rect width="900" height="1100" fill="url(#ssky)"/>
+  <circle cx="690" cy="180" r="200" fill="#fff3d8" opacity="0.7" filter="url(#sblur)"/>
+
+  <path d="M0 470 L150 424 L280 460 L430 420 L600 462 L760 430 L900 466 L900 520 L0 520 Z" fill="#a9c4c6" opacity="0.7" filter="url(#sblur)"/>
+  <rect y="500" width="900" height="230" fill="url(#ssea)"/>
+  <g opacity="0.35" fill="#eaf7f5">
+    <rect x="60" y="556" width="200" height="5" rx="2.5"/>
+    <rect x="420" y="596" width="280" height="5" rx="2.5"/>
+    <rect x="180" y="652" width="360" height="6" rx="3"/>
+    <rect x="640" y="690" width="220" height="6" rx="3"/>
+  </g>
+
+  <!-- villa -->
+  <g>
+    <rect x="0" y="612" width="330" height="200" rx="14" fill="#f6f0e5"/>
+    <rect x="46" y="660" width="86" height="106" rx="10" fill="#cfe0e0"/>
+    <rect x="176" y="660" width="104" height="106" rx="10" fill="#cfe0e0"/>
+    <path d="M0 612 h330 v-22 h-330 Z" fill="#e6dac6"/>
+  </g>
+
+  <!-- terrace + pool -->
+  <rect y="730" width="900" height="370" fill="#f0e7d7"/>
+  <rect x="190" y="812" width="640" height="230" rx="28" fill="url(#spool)"/>
+  <g opacity="0.5" fill="#e8f8f6">
+    <rect x="240" y="866" width="180" height="6" rx="3"/>
+    <rect x="480" y="912" width="240" height="6" rx="3"/>
+    <rect x="300" y="964" width="300" height="6" rx="3"/>
+  </g>
+
+  <!-- loungers -->
+  <g fill="#ffffff">
+    <path d="M40 856 h116 a20 20 0 0 1 20 20 v40 h-156 v-40 a20 20 0 0 1 20 -20 Z"/>
+    <path d="M40 966 h116 a20 20 0 0 1 20 20 v40 h-156 v-40 a20 20 0 0 1 20 -20 Z"/>
+  </g>
+
+  <!-- palm -->
+  <g>
+    <path d="M810 800 C 830 700 836 640 828 570" stroke="#8a7a63" stroke-width="14" fill="none" stroke-linecap="round"/>
+    <g stroke="#4e7566" stroke-width="12" stroke-linecap="round" fill="none">
+      <path d="M828 570 C 760 540 716 552 686 596"/>
+      <path d="M828 570 C 878 522 900 520 900 528"/>
+      <path d="M828 570 C 800 500 806 462 840 434"/>
+      <path d="M828 570 C 872 594 890 634 886 676"/>
+    </g>
+  </g>
+</svg>

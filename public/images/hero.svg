@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1500" width="1200" height="1500" role="img" aria-label="Mediterranean terrace view">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0.2" y2="1">
+      <stop offset="0" stop-color="#f6efe3"/>
+      <stop offset="0.38" stop-color="#e7e6dd"/>
+      <stop offset="0.62" stop-color="#cfe1e0"/>
+      <stop offset="1" stop-color="#b7d6d6"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5fa6a6"/>
+      <stop offset="0.45" stop-color="#2f8b8d"/>
+      <stop offset="1" stop-color="#14676c"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3ebdd"/>
+      <stop offset="1" stop-color="#e2d4bf"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#fff6e2" stop-opacity="0.95"/>
+      <stop offset="0.5" stop-color="#ffe9c2" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#ffe9c2" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="warm" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.55"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#0f5d5f" stop-opacity="0.18"/>
+    </linearGradient>
+    <filter id="soft" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    <filter id="softer" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="58"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="1500" fill="url(#sky)"/>
+
+  <!-- sun glow -->
+  <circle cx="880" cy="330" r="360" fill="url(#sun)"/>
+  <circle cx="880" cy="330" r="74" fill="#fff8ea" opacity="0.85" filter="url(#soft)"/>
+
+  <!-- distant coastline -->
+  <g filter="url(#soft)" opacity="0.7">
+    <path d="M0 742 L180 690 L330 726 L470 686 L640 730 L820 700 L980 736 L1200 706 L1200 790 L0 790 Z" fill="#9fbcc0"/>
+  </g>
+
+  <!-- sea -->
+  <rect x="0" y="770" width="1200" height="360" fill="url(#sea)"/>
+  <g opacity="0.35" fill="#e9f6f4">
+    <rect x="60" y="836" width="240" height="5" rx="2.5"/>
+    <rect x="420" y="874" width="330" height="5" rx="2.5"/>
+    <rect x="180" y="930" width="420" height="6" rx="3"/>
+    <rect x="700" y="962" width="380" height="6" rx="3"/>
+    <rect x="330" y="1024" width="520" height="7" rx="3.5"/>
+    <rect x="820" y="1082" width="300" height="7" rx="3.5"/>
+  </g>
+  <ellipse cx="880" cy="900" rx="120" ry="230" fill="#fff3d9" opacity="0.35" filter="url(#softer)"/>
+
+  <!-- terrace floor -->
+  <path d="M0 1130 L1200 1130 L1200 1500 L0 1500 Z" fill="url(#floor)"/>
+  <g opacity="0.35" stroke="#cbb89b" stroke-width="2">
+    <path d="M0 1236 H1200"/>
+    <path d="M0 1352 H1200"/>
+    <path d="M300 1130 V1500"/>
+    <path d="M760 1130 V1500"/>
+  </g>
+
+  <!-- pergola arch, right -->
+  <g fill="none" stroke="#cbb89b" stroke-width="14" opacity="0.85">
+    <path d="M1010 1130 V430 q0 -120 120 -120 H1200"/>
+    <path d="M1080 1130 V520"/>
+  </g>
+
+  <!-- planter + olive tree -->
+  <g>
+    <path d="M905 1130 h190 l-24 168 a26 26 0 0 1 -26 22 h-90 a26 26 0 0 1 -26 -22 Z" fill="#efe4d2"/>
+    <path d="M1000 1130 V900" stroke="#8a7a63" stroke-width="12" stroke-linecap="round"/>
+    <g fill="#5f7f6a" opacity="0.9">
+      <ellipse cx="1000" cy="836" rx="128" ry="82"/>
+      <ellipse cx="906" cy="880" rx="80" ry="52"/>
+      <ellipse cx="1092" cy="884" rx="76" ry="48"/>
+      <ellipse cx="1000" cy="768" rx="82" ry="52"/>
+    </g>
+  </g>
+
+  <!-- palm fronds, top left -->
+  <g stroke="#4e7566" stroke-width="9" stroke-linecap="round" fill="none" opacity="0.9">
+    <path d="M-40 96 C 160 60 300 140 392 268"/>
+    <path d="M40 92 C 130 130 168 190 192 254"/>
+    <path d="M74 60 C 200 92 280 160 336 244"/>
+    <path d="M-20 190 C 120 172 236 236 306 322"/>
+    <path d="M-30 20 C 150 8 286 66 372 168"/>
+  </g>
+
+  <!-- lounge chair silhouette, left foreground -->
+  <g fill="#ffffff" opacity="0.92">
+    <path d="M96 1214 h300 a34 34 0 0 1 34 34 v96 h-368 v-96 a34 34 0 0 1 34 -34 Z"/>
+    <path d="M20 1264 l150 -128 a40 40 0 0 1 62 12 l30 66 Z"/>
+  </g>
+  <g fill="#e2d4bf" opacity="0.9">
+    <rect x="120" y="1344" width="26" height="86" rx="13"/>
+    <rect x="380" y="1344" width="26" height="86" rx="13"/>
+  </g>
+
+  <!-- foreground bokeh -->
+  <g filter="url(#softer)" opacity="0.5">
+    <circle cx="180" cy="1440" r="120" fill="#f8f1e4"/>
+    <circle cx="640" cy="1470" r="150" fill="#efe1cc"/>
+  </g>
+
+  <rect width="1200" height="1500" fill="url(#warm)"/>
+</svg>
